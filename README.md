@@ -2,8 +2,15 @@
 
 Predicts the crystal structure of a 2D material from one STEM image: the lattice, the elements and the position of every atom.
 
-Made for Hackathon 2026 STEMVISION, challenge 2.8, with the dataset
-[microscopygpt-c2db-stem](https://huggingface.co/datasets/knc6/microscopygpt-c2db-stem) (3,155 training and 352 test images).
+We, the team STEMVision, made this project for the
+[Machine Learning for Microscopy Hackathon 3](https://kaliningroup.github.io/mic_hackathon_3/) (December 15-17, 2026), challenge 2.8.
+
+**Dataset:** [microscopygpt-c2db-stem](https://huggingface.co/datasets/knc6/microscopygpt-c2db-stem) (3,155 training and 352 test
+images).
+
+**MicroscopyGPT paper:** K. Choudhary, *MicroscopyGPT: Generating Atomic-Structure Captions from Microscopy Images of 2D Materials
+with Vision-Language Transformers*, J. Phys. Chem. Lett. 2025, 16, 7028-7035,
+[doi:10.1021/acs.jpclett.5c01257](https://doi.org/10.1021/acs.jpclett.5c01257).
 
 **Input:** the image and the chemical formula from the dataset's prompt.
 **Output:** a, b, c, the angles, and the element and x, y, z of every atom.
