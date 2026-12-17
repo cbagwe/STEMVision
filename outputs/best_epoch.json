@@ -1,0 +1,26 @@
+{
+  "epochs": 60,
+  "score": "MAE(a) / 0.8860 + MAE(gamma) / 12.8815",
+  "best_epoch": {
+    "epoch": 59,
+    "train_loss": 0.0692067406174499,
+    "train_score": 0.09972350293866306,
+    "train_mae_a": 0.08835281103782165,
+    "train_mae_gamma": 0.0,
+    "test_loss": 0.37453514337539673,
+    "test_score": 0.2410324433858552,
+    "test_mae_a": 0.17290707660076615,
+    "test_mae_gamma": 0.5909090909090909
+  },
+  "best_on_test_for_information_only": {
+    "epoch": 49,
+    "train_loss": 0.0843851454508773,
+    "train_score": 0.11024345147515709,
+    "train_mae_a": 0.09765145193626464,
+    "train_mae_gamma": 0.0003169572107765452,
+    "test_loss": 0.3655363917350769,
+    "test_score": 0.24025004914927112,
+    "test_mae_a": 0.17319087152313573,
+    "test_mae_gamma": 0.5767045454545454
+  }
+}

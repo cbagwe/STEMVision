@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stemvision"
+version = "1.0.0"
+description = "Crystal structures of 2D materials from STEM images"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "pillow>=10",
+    "pyyaml>=6",
+    "matplotlib>=3.8",
+    "torch>=2.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+abtem = ["abtem>=1.0.6"]  # optional check; on an NVIDIA GPU also install cupy-cuda12x[ctk]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

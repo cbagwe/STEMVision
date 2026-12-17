@@ -1,0 +1,35 @@
+data_dir: data/hf          # folder with train-*.parquet and test-*.parquet
+out_dir: outputs
+
+train:
+  epochs: 60
+  batch: 32                # total over all GPUs
+  lr: 0.002
+  width: 32                # size of the CNN; 32 gives about 5 million parameters
+  pool: 1                  # 2 = reduce the images to 128 x 128 first (faster)
+  max_roll: 8              # augmentation: random shift in pixels
+  noise: 0.03              # augmentation: random noise
+  elem_weight: 0.5         # loss weights: elements, structure type, gamma (lattice: 1)
+  type_weight: 0.1
+  gamma_weight: 0.2
+  seed: 0
+  device: null             # null = GPU if available; "mps" = Apple GPU
+  gpus: null               # set with --gpus
+
+fit:
+  candidates: 40           # templates compared with each image
+  refine: 12               # best ones that are fitted more finely
+
+heights:                   # models that correct the height z
+  epochs: 200
+  batch: 48                # images per step
+  models: 8                # the final prediction is their average
+  parallel: 2              # models trained at the same time on each GPU (about 15 GB each)
+
+submission:
+  file_name: AI-AtomGen-structure-microscopygpt_c2db_stem-test-rmsd
+  metadata:                # written to metadata.json; please fill in
+    model_name: stemvision
+    team_name: ""
+    project_url: ""
+    date_submitted: ""
